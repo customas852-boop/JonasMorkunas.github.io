@@ -333,11 +333,17 @@ a:hover {
   height: 100%;
 }
 
-.media-card video,
-.media-card audio {
+.media-card video {
   width: 100%;
   height: auto;
   border-radius: 12px;
+}
+
+/* <audio> su height:auto Chrome naršyklėje susitraukia iki 0 px */
+.media-card audio {
+  display: block;
+  width: 100%;
+  height: 54px;
 }
 
 .media-card .ratio {
